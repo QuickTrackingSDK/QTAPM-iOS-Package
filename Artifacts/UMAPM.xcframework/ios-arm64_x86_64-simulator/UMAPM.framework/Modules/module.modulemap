@@ -1,0 +1,5 @@
+framework module UMAPM {
+  header "UMAPMConfig.h"
+  header "UMCrashConfigure.h"
+  export *
+}

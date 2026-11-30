@@ -1,0 +1,6 @@
+framework module UMEFS {
+  umbrella header "UMEFS.h"
+  export *
+
+  module * { export * }
+}
